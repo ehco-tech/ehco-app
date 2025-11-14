@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1068783564345",
+    "project_id": "ehco-app",
+    "storage_bucket": "ehco-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068783564345:android:a3df15f3842e163f4a7fe8",
+        "android_client_info": {
+          "package_name": "com.rnc.ehcoApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMtv6OwOmX_9fpGUTua9pS3fR8uekkewY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
